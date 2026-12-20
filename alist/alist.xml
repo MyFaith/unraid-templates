@@ -15,7 +15,7 @@ Important: Initial password in the log.</Overview>
   <Category>Cloud: Network:Web Status:Stable</Category>
   <WebUI>http://[IP]:[PORT:5244]</WebUI>
   <TemplateURL/>
-  <Icon>https://alist.nn.ci/logo.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/MyFaith/unraid-templates/master/images/alist-icon.svg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
